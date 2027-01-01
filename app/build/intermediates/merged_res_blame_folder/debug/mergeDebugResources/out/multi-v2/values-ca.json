@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "ai.samvix.rec.app-mergeDebugResources-15:/values-ca/values-ca.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\rajpt\\.gradle\\caches\\8.9\\transforms\\9dd7481327d199e97aed7472754258c3\\transformed\\core-1.9.0\\res\\values-ca\\values-ca.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "100",
+                        "endOffsets": "151"
+                    }
+                }
+            ]
+        }
+    ]
+}
